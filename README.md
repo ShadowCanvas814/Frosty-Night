@@ -23,6 +23,7 @@ A Spicetify theme built on top of [StarryNight](https://github.com/b-chen00/Star
    ```
    spicetify config current_theme Frosty-Night color_scheme Frosty
    spicetify apply
+   spicetify restore backup apply
    ```
 4. To switch schemes later, either re-run `spicetify config color_scheme <Name>` and `spicetify apply`, or just use the switcher pill in the bottom-left corner of Spotify — it'll work immediately without restarting anything.
 
