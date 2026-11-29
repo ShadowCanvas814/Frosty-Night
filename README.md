@@ -2,7 +2,7 @@
 
 A Spicetify theme built on top of [StarryNight](https://github.com/b-chen00/StarryNight) — the starfield background, the shooting stars, the circular spinning cover art and the resizable Now Playing panel are all StarryNight's layout — with a new **Frosty** color scheme and a set of winter effects inspired by [Frostlight](https://github.com/flasnutt/Frostlight).
 
-![preview](Frosty-Night-V3/image1.png)
+![preview](Frosty-Night-V2/preview.png)
 
 ## What's in it
 
