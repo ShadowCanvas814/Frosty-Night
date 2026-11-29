@@ -1,0 +1,12 @@
+{
+  "name": "Frosty Night",
+  "description": "A cozy winter theme, animated snowfall, glowing christmas lights on the side and snow-capped albums. Multiple colour schemes available: All normal starry night schemes, And a new one: Frosty. Includes toggerable Icicles with a button in the top right.",
+  "preview": "preview.png",
+  "readme": "README.md",
+  "usercss": "user.css",
+  "schemes": "color.ini",
+  "authors": [
+    { "name": "ShadowCanvas815", "url": "https://github.com/ShadowCanvas814" }
+  ],
+  "tags": ["christmas", "winter", "dark", "animated", "snow", "cozy", "warm"]
+}
